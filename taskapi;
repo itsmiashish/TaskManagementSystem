@@ -1,0 +1,45 @@
+2026-01-13T14:16:27.040+05:30  INFO 1808 --- [taskapi;] [restartedMain] c.jspiders.taskapi.TaskapiApplication    : Starting TaskapiApplication using Java 25.0.1 with PID 1808 (C:\Users\ashis\Downloads\taskapi\taskapi\target\classes started by ashis in C:\Users\ashis\Downloads\taskapi\taskapi)
+2026-01-13T14:16:27.052+05:30  INFO 1808 --- [taskapi;] [restartedMain] c.jspiders.taskapi.TaskapiApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-01-13T14:16:27.124+05:30  INFO 1808 --- [taskapi;] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-13T14:16:27.124+05:30  INFO 1808 --- [taskapi;] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-13T14:16:28.451+05:30  INFO 1808 --- [taskapi;] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-13T14:16:28.522+05:30  INFO 1808 --- [taskapi;] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 1 JPA repository interface.
+2026-01-13T14:16:29.148+05:30  INFO 1808 --- [taskapi;] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-01-13T14:16:29.167+05:30  INFO 1808 --- [taskapi;] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-13T14:16:29.167+05:30  INFO 1808 --- [taskapi;] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-13T14:16:29.221+05:30  INFO 1808 --- [taskapi;] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2096 ms
+2026-01-13T14:16:29.469+05:30  INFO 1808 --- [taskapi;] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-13T14:16:29.549+05:30  INFO 1808 --- [taskapi;] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-13T14:16:30.230+05:30  INFO 1808 --- [taskapi;] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-13T14:16:30.276+05:30  INFO 1808 --- [taskapi;] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-13T14:16:30.783+05:30  INFO 1808 --- [taskapi;] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2453a349
+2026-01-13T14:16:30.786+05:30  INFO 1808 --- [taskapi;] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-13T14:16:30.936+05:30  INFO 1808 --- [taskapi;] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/taskdb]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: taskdb/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-13T14:16:32.001+05:30  INFO 1808 --- [taskapi;] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-13T14:16:32.078+05:30  INFO 1808 --- [taskapi;] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T14:16:32.290+05:30  INFO 1808 --- [taskapi;] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-13T14:16:32.490+05:30  WARN 1808 --- [taskapi;] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-13T14:16:32.903+05:30  INFO 1808 --- [taskapi;] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-01-13T14:16:32.912+05:30  INFO 1808 --- [taskapi;] [restartedMain] c.jspiders.taskapi.TaskapiApplication    : Started TaskapiApplication in 6.5 seconds (process running for 7.369)
+2026-01-13T14:16:54.453+05:30  INFO 1808 --- [taskapi;] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-13T14:16:54.455+05:30  INFO 1808 --- [taskapi;] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-13T14:16:54.459+05:30  INFO 1808 --- [taskapi;] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-01-13T14:16:54.987+05:30  INFO 1808 --- [taskapi;] [http-nio-8080-exec-1] c.j.taskapi.controllers.UserController   : createUser CreateUserRequest(name=Rahul_Gandhi, email=soniya@gcom, mobile=1234560790, password=rahulpasswa)
+2026-01-13T14:16:54.989+05:30  INFO 1808 --- [taskapi;] [http-nio-8080-exec-1] c.j.t.services.impl.AppUserServiceImpl   : Inside createUserRequest createUser() ✅ 
+2026-01-13T14:16:55.306+05:30  INFO 1808 --- [taskapi;] [http-nio-8080-exec-1] c.j.t.services.impl.AppUserServiceImpl   : UserCreated inside database UserCreated
+2026-01-13T14:17:28.127+05:30  INFO 1808 --- [taskapi;] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-13T14:17:28.138+05:30  INFO 1808 --- [taskapi;] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-13T14:17:28.145+05:30  INFO 1808 --- [taskapi;] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T14:17:28.148+05:30  INFO 1808 --- [taskapi;] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-13T14:17:28.156+05:30  INFO 1808 --- [taskapi;] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

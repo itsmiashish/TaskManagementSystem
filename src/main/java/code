@@ -1,0 +1,129 @@
+public ResponseEntity<List<AppUserDTO>> getAllUsers(Long userId){
+
+
+        boolean isPresent = appuserRepository.existsById(userId);
+        if(isPresent==false)
+        {
+            throw new IllegalArgumentException("Security ERROR : USERID is not VALID");
+        }
+        //database ops (GET ALL USERS FROM DB
+//        Collection<AppUser> values= userDb.values();
+
+
+        List<AppUser> appUserList = appuserRepository.findAll();
+        List<AppUserDTO> appUserDTOS=new ArrayList<>();
+
+
+// Business Logic (REMOVE PASSWORD DATA FROM RESPONSE)
+        // Build the response
+//for(AppUser appUser1:appUser){
+//    AppUserDTO appUserDTO=new AppUserDTO();
+//    appUserDTO.setEmail(appUser1.getEmail());
+//    appUserDTO.setMobile(appUser1.getMobile());
+//        appUserDTO.setName(appUser1.getName());
+//        appUserDTO.setActive(appUser1.isActive());
+//        appUserDTOS.add(appUserDTO);
+//}
+
+        // USING OBJECTMAPPER HERE
+
+        for(AppUser appUser1:appUserList){
+
+            AppUserDTO appUserDTO=mapper.convertValue(appUser1,AppUserDTO.class);
+            appUserList.add(appUser1);
+        }
+
+
+
+
+//return response
+    return ResponseEntity.status(HttpStatus.OK).body(appUserDTOS);
+    }
+
+
+       public ResponseEntity<AppUserDTO> getUserById(Long UserId) {
+            //execute bussiness logic
+
+            //perform db operation
+            AppUser appUser = userDb.get(UserId);
+
+
+            //build response object
+    //        AppUserDTO response = new AppUserDTO();
+    //        response.setName(appUser.getName());
+    //        response.setMobile(appUser.getMobile());
+    //        response.setEmail(appUser.getEmail());
+    //        response.setActive(appUser.isActive());
+
+
+            AppUserDTO response=mapper.convertValue(appUser,AppUserDTO.class);
+
+
+            //return response object
+            return ResponseEntity.status(HttpStatus.OK).body(response);
+        }
+
+
+
+        package com.jspiders.taskapi.data.task;
+
+        import jakarta.validation.constraints.NotBlank;
+        import lombok.Data;
+        import org.hibernate.validator.constraints.Length;
+
+        @Data
+        public class CreateTaskRequest {
+        @Length(min=3, max=45)
+        @NotBlank(message = "title cannot be empty")
+            private String title;
+            @Length(min=3, max=45)
+            @NotBlank(message = "title cannot be empty")
+            private String description;
+            @Length(min=3, max=45)
+            @NotBlank(message = "description cannot be empty")
+            private String status;
+
+
+
+
+
+        //    @Length(min=3, max=45)
+        //    @NotBlank(message = "title cannot be empty")
+        //    private String createdAt;
+        //    @Length(min=3, max=45)
+        //    @NotBlank(message = "title cannot be empty")
+        //    private String updatedAt;
+
+        }
+
+
+ public ResponseEntity<CreateTaskResponse> createTask(CreateTaskRequest createTaskRequest) {
+      log.info("TaskServiceImp createTask(){}",createTaskRequest);
+
+CreateTaskResponse response = new CreateTaskResponse();
+
+// sending success message
+//response.setMessage("Task created");
+//Long taskID=saveTask(createTaskRequest);
+//response.setTaskID(taskID);
+//response.setStatus("Success");
+
+
+
+
+
+//         validation
+        validateDescription(createTaskRequest);
+        validateTitle(createTaskRequest);
+//printing
+//        System.out.println(createTaskRequest.getDescription());
+//        System.out.println(createTaskRequest.getTitle());
+//        System.out.println(createTaskRequest.getCreatedAt());
+//        System.out.println(createTaskRequest.getCreatedAt());
+//        System.out.println(createTaskRequest.getStatus());
+
+
+log.info("TaskServiceImp createTask(): TaskCreated ");
+
+        return ResponseEntity.status(HttpStatus.CREATED).body(response);
+    }
